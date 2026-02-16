@@ -1,0 +1,7 @@
+{
+  "name": "MM Voyages HAJJ & OMRA",
+  "description": "Premium travel agency specializing in Hajj and Omra spiritual journeys from France. Expert guidance, high-quality service, and serene travel experiences.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
